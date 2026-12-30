@@ -21,7 +21,8 @@ permissions:
 
 jobs:
   ci-check:
-    runs-on: ubuntu-latest
+    # Python 3.9 の配布が 26.04 には無いので、ubuntu-latest にしない
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
@@ -30,7 +31,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.9"
-      - run: pip install reuse
+      # reuse の依存は Python 3.10 以上が要るので、検査に使う 3.9 とは別の環境に入れる
+      - run: pipx install reuse
       - run: make ci-check
 
   pr-title:
