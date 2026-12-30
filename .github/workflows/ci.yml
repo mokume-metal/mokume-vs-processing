@@ -21,7 +21,8 @@ permissions:
 
 jobs:
   ci-check:
-    runs-on: ubuntu-latest
+    # Python 3.9 の配布が 26.04 には無いので、ubuntu-latest にしない
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
