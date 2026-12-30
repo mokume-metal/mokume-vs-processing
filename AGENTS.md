@@ -19,7 +19,7 @@ Issue の起こし方・分類・コメントの置き場と署名・コミッ�
 | 設計判断の正典 | `docs/decisions/` の ADR | **同じく持つ** — ただし扱うのは比べ方だけ ([ADR-0000](docs/decisions/0000-record-decisions.md))。外のパッケージが ADR を持たない (ADR-0026 第 3 段) のから外れる |
 | 検査 | `make ci-check` | `make ci-check` (**事例の並び・ハーネス・reuse lint の 3 本**)。足すのは実害が出てから |
 | 描画の証跡 | 描画 PR に必須 | **求めない** (ADR-0026 第 3 段)。代わりに、スケッチを触った PR には計測の表を貼る |
-| ルールセットと App | 承認 1 を求めるルールセット + App | **承認 0 のルールセットだけ** (PR 必須・必須チェック・署名)。承認を求めないので App は要らない (ADR-0026 第 2 段。承認が要る変更が育ったら 2 つ同時に入れる) |
+| ルールセットと App | 承認 0 のルールセット。App は使わない ([ADR-0044](https://github.com/mokume-metal/mokume/blob/main/docs/decisions/0044-maintainer-authored-prs-without-approval-gate.md)) | **同じ** (PR 必須・必須チェック・署名) |
 | 版の張り方 | — | mokume は **`exact`** で固定する。版を上げる PR で全事例を測り直して表を貼り替える |
 
 ## 公平さ — 「その比較はずるい」と言われないために
